@@ -1,0 +1,4 @@
+[
+  { "id": "t1", "type": "Invoice", "amount": 125, "currency": "USD" },
+  { "id": "t2", "type": "Withdrawal", "amount": 85, "currency": "USD" }
+]
